@@ -172,7 +172,7 @@
 .contentbody {
   background-color: rgba(0, 0, 0, 0.5);
   margin: 2%;
-  height: 66%;
+  height: 56%;
   padding: 4%;
   padding-top: 2%;
   text-align: justify;
@@ -202,4 +202,18 @@ body {
 
 img {
   width: 100%;
+}
+
+table {
+  width: 100% !important;
+  margin-left: 0 !important;
+}
+
+tr:nth-child(even){background-color: transparent !important;}
+
+tr:hover {background-color: #aaa !important;}
+
+.fifty {
+  width: 100% !important;
+  margin-left: 0 !important;
 }

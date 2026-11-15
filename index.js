@@ -21,7 +21,7 @@ function todaysDate() {
   ];
   const dayOfWeek = daysOfWeek[currentDateTime.getDay()];
   const day = currentDateTime.getDate();
-  const month = currentDateTime.getMonth();
+  const month = currentDateTime.getMonth() + 1;
   const year = currentDateTime.getFullYear().toString().substr(-2);
   const date =
     day + "." + month + "." + year + " " + (time >= 12 ? "PM" : "AM");
@@ -58,4 +58,20 @@ function setChangesText() {
 
 function setPreviewsText() {
   $("#content-text").load("previews.html");
+}
+
+function setGainNationText() {
+  $("#content-text").load("gain-nationality.html");
+}
+
+function setProStatusText() {
+  $("#content-text").load("pro-status-update.html");
+}
+
+function setForeignText() {
+  $("#content-text").load("foreign-restrictions.html");
+}
+
+function setWindowsText() {
+  $("#content-text").load("transfer-windows.html");
 }
